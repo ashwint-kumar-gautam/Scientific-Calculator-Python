@@ -52,11 +52,6 @@ A modern scientific calculator developed using **Python and Tkinter**. This proj
 
 ## Screenshot
 
-Add a screenshot of your calculator in the `screenshots` folder and display it here:
-
-```markdown
-![Scientific Calculator](screenshots/calculator.png)
-```
 
 ## Author
 
