@@ -28,7 +28,7 @@ A modern scientific calculator developed using **Python and Tkinter**. This proj
 1. Clone this repository:
 
    ```bash
-   git clone YOUR_REPOSITORY_URL
+   git clone https://github.com/ashwint-kumar-gautam/Scientific-Calculator-Python.git
    ```
 
 2. Navigate to the project folder:
