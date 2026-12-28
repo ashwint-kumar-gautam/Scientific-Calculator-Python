@@ -51,7 +51,7 @@ A modern scientific calculator developed using **Python and Tkinter**. This proj
 | Escape | Clear |
 
 ## Screenshot
-
+calculator.png
 
 ## Author
 
